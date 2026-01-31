@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "skyblockpv",
+	"version": "${version}",
+	"name": "SkyblockPV",
+	"description": "Provides users with the original neu profile view command in modern minecraft",
+	"authors": [
+		"Rosy!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/skyblockpv/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.rosy.skyblockpv.SkyblockPV"
+		],
+		"fabric-datagen": [
+			"net.rosy.skyblockpv.SkyblockPVDataGenerator"
+		],
+		"client": [
+			"net.rosy.skyblockpv.SkyblockPVClient"
+		]
+	},
+	"mixins": [
+		"skyblockpv.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
